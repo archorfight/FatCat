@@ -1,0 +1,25 @@
+{
+  "name": "fatcat-lottery",
+  "version": "1.0.0",
+  "description": "🐱 年会猫咪主题抽奖系统 - 让铲屎官们期待喵星人的眷顾",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "build:file": "vite build --mode file"
+  },
+  "dependencies": {
+    "vue": "^3.4.0",
+    "vue-router": "^4.2.5",
+    "pinia": "^2.1.7",
+    "three": "^0.160.0",
+    "xlsx": "^0.18.5",
+    "idb": "^8.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "vite": "^5.0.0",
+    "sass": "^1.69.0"
+  }
+}

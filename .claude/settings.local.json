@@ -1,0 +1,10 @@
+{
+  "model": "glm-4.6",
+  "alwaysThinkingEnabled": true,
+  "permissions": {
+    "allow": [
+      "Edit",
+      "Bash(pwd:*)"
+    ]
+  }
+}
